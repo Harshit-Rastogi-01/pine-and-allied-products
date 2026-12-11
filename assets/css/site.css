@@ -23,7 +23,6 @@
 
   --serif: "Fraunces", Georgia, "Times New Roman", serif;
   --sans: "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  --hand: "Kalam", "Segoe Print", cursive;
 
   --wrap: 1200px;
   --gutter: clamp(20px, 4vw, 40px);
@@ -113,11 +112,10 @@ h1, h2, h3 {
 }
 .site-header.is-scrolled { border-bottom-color: var(--line); }
 .header-bar { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: var(--header); }
-.brand { display: flex; align-items: center; gap: 12px; color: var(--pine); text-decoration: none; min-width: 0; }
-.brand-mark { width: 52px; height: 29px; flex: none; }
-.brand-text { display: flex; flex-direction: column; min-width: 0; }
-.brand-name { font: 700 1.32rem/1 var(--hand); letter-spacing: .01em; white-space: nowrap; padding-top: 3px; }
-.brand-tag { font: 500 .78rem/1 var(--sans); color: var(--muted); margin-top: 5px; white-space: nowrap; }
+.brand { display: block; flex: none; min-width: 0; line-height: 0; }
+.brand-logo { display: block; height: 44px; width: auto; }
+.site-nav a { white-space: nowrap; }
+@media (max-width: 1100px) { .brand-logo { height: 34px; } .site-nav a:not(.btn) { padding-inline: 11px; } }
 .site-nav { display: flex; align-items: center; gap: 4px; }
 .site-nav a:not(.btn) { padding: 10px 14px; border-radius: 999px; font-weight: 500; text-decoration: none; }
 .site-nav a:not(.btn):hover { background: var(--paper-2); }
@@ -152,16 +150,9 @@ h1, h2, h3 {
   .js .site-nav a:not(.btn):hover, .js .site-nav a[aria-current="page"] { background: none; color: var(--mint-ink); }
   .js .site-nav .btn { margin: 28px 0 0; min-height: 54px; }
 }
-@media (max-width: 420px) {
-  .brand { gap: 9px; }
-  .brand-mark { width: 40px; height: 22px; }
-  .brand-name { font-size: 1.02rem; }
-  .brand-tag { font-size: .68rem; }
-}
-@media (max-width: 350px) {
-  .brand-name { font-size: .9rem; }
-  .brand-tag { display: none; }
-}
+@media (max-width: 960px) { .brand-logo { height: 40px; } }
+@media (max-width: 440px) { .brand-logo { height: 33px; } }
+@media (max-width: 360px) { .brand-logo { height: 28px; } }
 
 /* ---------- bands and section heads ---------- */
 .band { padding-block: clamp(64px, 9vw, 112px); }
@@ -472,8 +463,8 @@ h1, h2, h3 {
   grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 48px;
   padding-bottom: 40px; border-bottom: 1px solid rgba(255, 255, 255, .12);
 }
-.footer-brand .brand { color: #fff; }
-.footer-brand .brand-tag { color: rgba(255, 255, 255, .6); }
+.footer-brand .brand { flex: 0 1 460px; }
+.footer-brand .brand-logo { width: 100%; height: auto; }
 .footer-brand p { margin: 0; max-width: 46ch; }
 .site-footer h2 { font: 600 .95rem/1.2 var(--sans); color: #fff; margin-bottom: 18px; letter-spacing: 0; }
 .footer-families { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 32px; }
