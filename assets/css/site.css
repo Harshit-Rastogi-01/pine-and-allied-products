@@ -298,6 +298,8 @@ h1, h2, h3 {
 
 /* ---------- quote band ---------- */
 .quote-band { padding-block: clamp(56px, 7vw, 88px); }
+/* lighter than the footer, with a thin line where they meet, so the page ends and the footer begins */
+.band--dark.quote-band { background: var(--pine); border-bottom: 1px solid rgba(255, 255, 255, .22); }
 .quote-grid { display: flex; flex-wrap: wrap; gap: 28px 48px; align-items: center; justify-content: space-between; }
 .quote-band h2 { font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 10px; }
 .quote-band p { margin: 0; color: rgba(255, 255, 255, .78); }
@@ -417,9 +419,6 @@ h1, h2, h3 {
 .card-label { margin: 0 0 6px; color: var(--mint-ink); font-weight: 600; font-size: .92rem; }
 .founder-card h3 { font-size: 1.7rem; margin-bottom: 12px; }
 .founder-card p:last-child { margin: 0; color: var(--muted); }
-.cert-thumb > a { display: block; max-width: 260px; border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; background: var(--card); padding: 10px; }
-.cert-thumb figcaption { margin-top: 10px; font-size: .9rem; color: var(--muted); }
-.cert-thumb figcaption a { color: var(--mint-ink); font-weight: 600; }
 .cert-full > a { display: block; max-width: 560px; margin-inline: auto; padding: 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--r-lg); }
 .cert-full img { border-radius: 6px; }
 
