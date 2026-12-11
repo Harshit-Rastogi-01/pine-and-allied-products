@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harshit-rastogi-01.github.io/pine-and-allied-products/sitemap.xml
